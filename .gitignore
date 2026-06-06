@@ -1,0 +1,63 @@
+# ── Secrets — NEVER commit .env ───────────────────────────────────────────────
+.env
+# Keep the example template
+!.env.example
+
+# ── Python virtual environment ─────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python bytecode ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyc
+
+# ── Runtime outputs ────────────────────────────────────────────────────────────
+outputs/
+# Keep placeholder so the folder structure is documented
+!outputs/.gitkeep
+!outputs/conversations/.gitkeep
+
+# ── Generated audio files ──────────────────────────────────────────────────────
+*.wav
+*.mp3
+*.pcm
+*.ogg
+*.flac
+
+# ── Instructor brief cache (runtime-generated, may be large) ──────────────────
+cache/instructor_briefs/*.json
+# Keep the placeholder so the directory is tracked
+!cache/instructor_briefs/.gitkeep
+
+# ── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+*.log.*
+
+# ── IDE / editor ───────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Test / lint caches ─────────────────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── OS artefacts ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Distribution / packaging ───────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/

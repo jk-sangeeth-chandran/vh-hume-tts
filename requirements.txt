@@ -1,0 +1,22 @@
+# ── Core project dependencies ─────────────────────────────────────────────────
+python-dotenv>=1.0.1
+openai>=1.40.0
+google-genai>=0.3.0
+
+# Optional LLM providers — uncomment if needed:
+# groq>=0.9.0
+# openai>=1.40.0  # already included above; also covers xAI via the OpenAI SDK
+
+# ── Hume CLM server (Milestone 2) ────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+
+# ── Hume Octave TTS (Phase 2b) ───────────────────────────────────────────────
+# Official Hume Python SDK — primary synthesis path (tts_client.py tries this first).
+hume>=0.7.0
+# requests — REST fallback if hume SDK not installed or fails.
+requests>=2.31.0
+# Audio playback (HUME_TTS_PLAYBACK=true).
+sounddevice>=0.4.6
+soundfile>=0.12.1
